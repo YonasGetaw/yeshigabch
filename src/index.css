@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Custom styles for admin dashboard */
+.admin-container {
+  min-height: 100vh;
+}
+
+.sidebar-transition {
+  transition: all 0.3s ease;
+}
